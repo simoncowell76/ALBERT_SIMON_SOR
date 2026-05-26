@@ -1,0 +1,117 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, verdana, sans-serif;
+    color: beige;
+    font-size: 10px;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url("design/teglafal.jpg");
+}
+header h1{
+    font-size: 32px;
+}
+header{
+    height: 300px;
+    background-size: cover;
+    font-weight:bold;
+    font-family:Garamond;
+    text-align: left;
+    letter-spacing: 4px;
+    padding-top:30px;
+    padding-left: 30px;
+    background-image: url("design/beer-new_401732638.jpg");
+    grid-area: h;
+}
+nav li:hover{
+    background-color: pink;
+}
+nav li{
+    text-align: center;
+    list-style-type: none;
+    border:1px solid white;
+    border-radius: 5px;
+}
+nav a{
+    font-weight: bold;
+    text-decoration: none;
+    color:red;
+}
+nav a:hover{
+    color: white;
+}
+nav{
+    display:block;
+    width: 100%;
+    padding: 10px;
+    align-items: left;
+    grid-area: n;
+}
+aside{
+    grid-area: as;
+}
+article p{
+    padding: 10px;
+    font-size: 10px;
+}
+article img{
+    max-width: 200px;
+    height: auto;
+    padding: 10px;
+    float: left;
+}
+article h2{
+    padding: 10px;
+    font-size: 15px;
+}
+article{
+    min-height: 250px;
+    list-style-type: square;
+    text-align: justify;
+    grid-area: ar;
+}
+footer{
+    min-height: 120px;
+    background-color: lightgray;
+    grid-area: f;
+}
+img{
+    width: 100%;
+}
+.kep{
+    grid-area: k;
+}
+.szoveg{
+    grid-area: sz;
+}
+main{
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #333333;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+    "h h h"
+    "ar ar as"
+    "f f f ";
+}
+article{
+    background-color: black;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+    "k sz"
+}
+@media screen and (max-width: 700px){
+    main{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "h"
+        "n"
+        "as"
+        "ar"
+        "f";
+    }
+}
